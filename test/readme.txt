@@ -1,0 +1,1 @@
+This folder is for random script for reusing so i don't have to manually write them every time

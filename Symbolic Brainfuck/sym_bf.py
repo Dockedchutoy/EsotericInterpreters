@@ -1,5 +1,6 @@
 import sys
 
+# i actually don't think it works but eh
 
 def sym_bf(program):
     """
