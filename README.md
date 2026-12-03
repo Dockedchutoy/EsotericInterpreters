@@ -1,14 +1,16 @@
 # EsotericInterpreters
 Interpreters of esolangs in Python unless noted otherwise.
 
-All interpreters are mostly written as importable functions. I think.
+Most interpreters are mostly written as importable functions. I think. ion know
 
 ## List of Esolangs
 * ¬ - Runs only when the universe doesn't exist (Python)
 * 1 Bit, a Quarter Byte - It's just a more complicated adder (Nim)
+* Arch is the best! - Arch is the best! (Nim)
 * Asterisk - Useless language using mostly asterisk (Nim)
 * Bgt - An esolang made in a few minutes (Nim)
 * BRING BACK THE OLD SANDBOX - A "memorial" language (Nim)
+* Cut - An accumulator language that works with the instruction counter (Nim)
 * Deadfish - One of the more known joke esolangs with only four instructions (Nim, Python)
 * Symbolic Brainfuck - Brainfuck extension using symbols (Python)
 
